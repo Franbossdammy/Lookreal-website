@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   keywords: ['marketplace', 'vendor booking', 'local services', 'product ordering', 'escrow payment', 'mobile app', 'iOS', 'Android'],
   icons: {
     icon: '/favicon.png',
-    apple: '/assets/logo.png',
+    apple: '/apple-touch-icon.png',
   },
   openGraph: {
     title: 'LookReal — Book beauty & wellness, locally.',
