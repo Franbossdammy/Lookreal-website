@@ -625,7 +625,7 @@ const Icon = (path: React.ReactNode) => (
 
 const FEATURES: Feature[] = [
   { category: 'marketplace', title: 'Local marketplace', description: 'Browse products and services from vendors in your city — all curated, approved, and ready to book.', icon: Icon(<><path d="M16 11V7a4 4 0 00-8 0v4" /><path d="M5 9h14l1 12H4L5 9z" /></>) },
-  { category: 'booking', title: 'One-tap bookings', description: 'See availability, pick a slot, pay a deposit. The vendor confirms in minutes — no DMs.', icon: Icon(<><rect x="3" y="4" width="18" height="18" rx="2" /><path d="M16 2v4M8 2v4M3 10h18" /></>) },
+  { category: 'booking', title: 'One-tap bookings', description: 'See availability, pick a slot and pay securely in the app. The vendor confirms in minutes — no DMs.', icon: Icon(<><rect x="3" y="4" width="18" height="18" rx="2" /><path d="M16 2v4M8 2v4M3 10h18" /></>) },
   { category: 'marketplace', title: 'Smart search', description: 'Filter by distance, rating, category, and price. Save your favourite vendors for later.', icon: Icon(<><circle cx="11" cy="11" r="7" /><path d="M21 21l-4.3-4.3" /></>) },
   { category: 'marketplace', title: 'Offer bargaining', description: 'Propose a price. Counter-offer. Negotiate like real life — but inside the app.', icon: Icon(<><path d="M12 1v22M17 5H9.5a3.5 3.5 0 100 7h5a3.5 3.5 0 110 7H6" /></>) },
   { category: 'security', title: 'Escrow protection', description: 'Your money is held safely until the service is complete. Automatic releases, zero drama.', icon: Icon(<><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><path d="M9 12l2 2 4-4" /></>) },
@@ -646,7 +646,7 @@ const SHOWCASE_POINTS = [
 
 const STEPS = [
   { title: 'Discover.', body: 'Open the app and find trusted professionals near you — filtered by what you actually need.' },
-  { title: 'Book or buy.', body: 'Pick a time, place an order, or send an offer. Pay a deposit to lock it in.' },
+  { title: 'Book or buy.', body: 'Pick a time, place an order, or send an offer. Pay in the app and we hold it safely.' },
   { title: 'Enjoy.', body: 'Message, show up, get glowing. Your payment releases when the service is done.' },
 ]
 
